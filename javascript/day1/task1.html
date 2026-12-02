@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+var studentname="arun";
+let score=50;
+score=75;
+const course="js";
+console.log(studentname);
+console.log(score);
+console.log(course);
+
+const checkScope = () => {
+    if (true) {
+        var first = 10;
+        let second = 20;
+        const third = 30;
+    }
+
+    console.log(first);
+    console.log(second);
+    console.log(third);
+}
+checkScope();
+
+let marks = 80;
+const showMarks = () => {
+    let marks = 95;
+    console.log(marks);
+};
+showMarks();
+console.log(marks);
+
+const checkAge=(age)=>{
+if(age<=18){
+    console.log("not eligible");
+}
+console.log("eligible");
+}
+checkAge(16);
+checkAge(21);
+
+const createCounter = () => {
+    let count = 10;
+    return ()=>{
+        count++;
+        console.log(count);
+    };
+}
+let firstCounter = createCounter();
+let secondCounter = createCounter();
+firstCounter();
+firstCounter();
+secondCounter();
+firstCounter();
+
+let total = 100;
+total+= 50;
+console.log(total);
+console.log(total++);
+console.log(total);
+console.log(++total);
+
+let enteredPin = "1234";
+let savedPin = 1234;
+console.log(enteredPin == savedPin);
+console.log(enteredPin === savedPin);
+console.log(Number(enteredPin) === savedPin);
+    </script>
+</body>
+</html>
