@@ -1,0 +1,109 @@
+<script>
+// task1
+// const arr=[3, 5, 9, 10, 12, 14];
+
+// arr.forEach((value)=>{
+//     if(value%3===0){
+//         console.log(value);
+//     }
+// })
+
+const arryofobj=[
+    { name: "react", price: 7000 },
+    { name: "JS", price: 5000 },
+    { name: "Node", price: 36000 },
+    { name: "HTML", price: 35000 },
+    { name: "CSS", price: 7000 }
+];
+const values=arryofobj.map((e)=>{
+    return e.name;
+})
+console.log(values);
+
+const price=arryofobj.find((e)=>{
+    return e.price>30000;
+})
+console.log(price);
+
+const filtvalue=arryofobj.filter((e)=>{
+    return e.price<=7000;
+})
+console.log(filtvalue);
+
+const total = arryofobj.reduce((sum, item) => {
+    return sum + item.price;
+}, 0);
+
+console.log(total);
+
+const average = total / arryofobj.length;
+
+console.log(average);
+
+// task2
+const first = arryofobj.find((item) => {
+    return item.price >= 5000 && item.price <= 10000;
+});
+
+console.log(first);
+
+
+const all = arryofobj.filter((item) => {
+    return item.price >= 5000 && item.price <= 10000;
+});
+
+console.log(all);
+
+const firstfind = arryofobj.find((item) => item.price > 40000);
+const allvalue= arryofobj.filter((item) => item.price > 40000);
+
+console.log(firstfind);
+console.log(all);
+
+// task3
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+
+const selected = cart.filter((item) => {
+    return item.quantity > 0;
+});
+
+const result = selected.map((item) => {
+    return {
+        name: item.name,
+        subtotal: item.price * item.quantity
+    };
+});
+
+console.log(result);
+
+const redvalue = result.reduce((sum, item) => {
+    return sum + item.subtotal;
+}, 0);
+
+console.log("Final Bill:", redvalue);
+
+const marks = [45, 60, 75];
+
+const updatedMarks = marks.map((mark) => {
+    mark + 5;
+});
+
+console.log(updatedMarks);
+
+const markvalues = [45, 60, 75];
+
+const updatedMark = markvalues.map((mark) => {
+    return mark + 5;
+});
+
+console.log(updatedMark);
+
+updatedMarks.forEach((mark) => {
+    console.log(mark);
+});
+
+</script>
