@@ -1,0 +1,43 @@
+<script>
+const greet=(username,callback)=>{
+    callback(username);
+}
+const welcome=(username)=>{
+    console.log("hello", username, "welcome to javascript");
+}
+greet("Mukund",welcome); 
+
+const value=()=>{
+    let a=0;
+    const secondvalue=()=>{
+        a++;
+        console.log(a);
+    }
+    return secondvalue;
+}
+const innerfunction=value();
+innerfunction();
+innerfunction();
+innerfunction();
+innerfunction();
+innerfunction();
+
+const getData=()=>{
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve("Data Received");
+        }, 3000);
+    });
+}
+
+async function display() {
+    console.log("running...");
+
+    await getData();
+
+    console.log("Data Received");
+    console.log("Process Completed");
+}
+
+display();
+</script>
